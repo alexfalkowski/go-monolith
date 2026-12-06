@@ -172,7 +172,8 @@ jobs:
     working_directory: ~/go-monolith
     steps:
       - checkout-submodules
-      - run: make pull
+      - attach_workspace:
+          at: /tmp/workspace
       - setup_remote_docker:
           docker_layer_caching: true
       - run:
