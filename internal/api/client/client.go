@@ -1,15 +1,15 @@
 package client
 
 import (
-	"github.com/alexfalkowski/go-service/v3/config/client"
-	"github.com/alexfalkowski/go-service/v3/context"
-	"github.com/alexfalkowski/go-service/v3/env"
-	"github.com/alexfalkowski/go-service/v3/id"
-	"github.com/alexfalkowski/go-service/v3/telemetry/logger"
-	"github.com/alexfalkowski/go-service/v3/transport/grpc"
-	"github.com/alexfalkowski/go-service/v3/transport/grpc/breaker"
-	"github.com/alexfalkowski/go-service/v3/transport/grpc/limiter"
-	"github.com/alexfalkowski/go-service/v3/transport/grpc/retry"
+	"github.com/alexfalkowski/go-service/v4/config/client"
+	"github.com/alexfalkowski/go-service/v4/context"
+	"github.com/alexfalkowski/go-service/v4/env"
+	"github.com/alexfalkowski/go-service/v4/id"
+	"github.com/alexfalkowski/go-service/v4/telemetry/logger"
+	"github.com/alexfalkowski/go-service/v4/transport/grpc"
+	"github.com/alexfalkowski/go-service/v4/transport/grpc/breaker"
+	"github.com/alexfalkowski/go-service/v4/transport/grpc/limiter"
+	"github.com/alexfalkowski/go-service/v4/transport/grpc/retry"
 	"github.com/alexfalkowski/go-signal/v2"
 )
 

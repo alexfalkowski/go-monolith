@@ -5,9 +5,9 @@ import (
 	"github.com/alexfalkowski/go-health/v2/server"
 	echoer "github.com/alexfalkowski/go-monolith/api/echoer/v1"
 	greeter "github.com/alexfalkowski/go-monolith/api/greeter/v1"
-	"github.com/alexfalkowski/go-service/v3/env"
-	"github.com/alexfalkowski/go-service/v3/errors"
-	"github.com/alexfalkowski/go-service/v3/health"
+	"github.com/alexfalkowski/go-service/v4/env"
+	"github.com/alexfalkowski/go-service/v4/errors"
+	"github.com/alexfalkowski/go-service/v4/health"
 )
 
 func register(name env.Name, srv *server.Server, cfg *Config) error {
